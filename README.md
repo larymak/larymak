@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-## I'm Hillary — a passionate Technical Writer ✍️ and community advocate, committed to empowering developers and inspiring upcoming tech talent. I thrive in open-source spaces and love collaborating with people who believe in giving back.
+## Hillary here, a passionate Technical Writer ✍️ and community advocate, committed to empowering developers and inspiring upcoming tech talent. I thrive in open-source spaces and love collaborating with people who believe in giving back.
 
 - 🔭 Currently working on: Python, Django & Open Source projects
 - 🌱 Learning: Cybersecurity 🔐
