@@ -3,7 +3,7 @@
 ## Hillary here, a passionate Technical Writer ✍️ and community advocate, committed to empowering developers and inspiring upcoming tech talent. I thrive in open-source spaces and love collaborating with people who believe in giving back.
 
 - 🔭 Currently working on: Python, Django & Open Source projects
-- 🌱 Learning: Cybersecurity 🔐
+- 🌱 Learning: More about AI
 - 👯 Open to collaborating with: Content creators, developers & community builders
 - 💬 Ask me about: Anything tech — I might surprise you! 😂
 - ⚡ Fun fact: I’m into photography, cooking, and traveling
