@@ -129,6 +129,11 @@ Explore my publications:
 ### 📰 Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [AWS re/Start - Cloud Computing for Beginners](https://larymak.hashnode.dev/aws-restart-cloud-computing-for-beginners)
+- [How to Contribute to Open-Source Projects – A Handbook for Beginners](https://www.freecodecamp.org/news/how-to-contribute-to-open-source-handbook/)
+- [How to Check if a Key Exists in a Dictionary in Python – Python Dict Has Key](https://www.freecodecamp.org/news/how-to-check-if-a-key-exists-in-a-dictionary-in-python/)
+- [ImportError: cannot import name &#39;force text&#39; from &#39;django.utils.encoding&#39; [Python Error Solved]](https://www.freecodecamp.org/news/importerror-cannot-import-name-force-text-from-django-utils-encoding-python-error-solved/)
+- [What is a PWA? Progressive Web Apps for Beginners](https://www.freecodecamp.org/news/what-are-progressive-web-apps/)
 <!-- BLOG-POST-LIST:END -->
 
 *Automatically updated daily from freeCodeCamp and Hashnode.*
