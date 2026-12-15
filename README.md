@@ -115,30 +115,23 @@ I believe in continuous learning, building practical projects, documenting my pr
 
 Explore more of my work in my [GitHub repositories](https://github.com/larymak?tab=repositories).
 
+
 ## ✍️ Technical Writing
 
-I write about software development, developer tools, open source, cybersecurity, and technology.
+I write about software development, developer tools,
+open source, cybersecurity, and technology.
 
-Find my articles on:
+Explore my publications:
 
 - [freeCodeCamp](https://www.freecodecamp.org/news/author/larymak/)
 - [Hashnode](https://larymak.hashnode.dev/)
-- [DEV Community](https://dev.to/larymak)
 
 ### 📰 Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
-- [AWS re/Start - Cloud Computing for Beginners](https://larymak.hashnode.dev/aws-restart-cloud-computing-for-beginners)
-- [How to Contribute to Open-Source Projects – A Handbook for Beginners](https://www.freecodecamp.org/news/how-to-contribute-to-open-source-handbook/)
-- [How to Check if a Key Exists in a Dictionary in Python – Python Dict Has Key](https://www.freecodecamp.org/news/how-to-check-if-a-key-exists-in-a-dictionary-in-python/)
-- [ImportError: cannot import name &#39;force text&#39; from &#39;django.utils.encoding&#39; [Python Error Solved]](https://www.freecodecamp.org/news/importerror-cannot-import-name-force-text-from-django-utils-encoding-python-error-solved/)
-- [What is a PWA? Progressive Web Apps for Beginners](https://www.freecodecamp.org/news/what-are-progressive-web-apps/)
-- [What is Ethical Hacking? A Cybersecurity Definition of Ethical Hackers](https://www.freecodecamp.org/news/what-is-ethical-hacking/)
-- [Open Source Projects Every Developer Should Know About](https://www.freecodecamp.org/news/open-source-projects-every-dev-should-know/)
-- [How to Communicate with ChatGPT – A Guide to Prompt Engineering](https://www.freecodecamp.org/news/how-to-communicate-with-ai-tools-prompt-engineering/)
-- [How to Use GitHub Actions to  Automate Open-Source Projects](https://www.freecodecamp.org/news/automate-open-source-projects-with-github-actions/)
-- [Why Python is Good for Beginners – and How to Start Learning It](https://www.freecodecamp.org/news/why-learn-python-and-how-to-get-started/)
 <!-- BLOG-POST-LIST:END -->
+
+*Automatically updated daily from freeCodeCamp and Hashnode.*
 
 ## 📊 GitHub Statistics
 
