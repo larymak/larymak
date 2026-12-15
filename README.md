@@ -175,7 +175,7 @@ Explore my publications:
   <a href="https://twitter.com/larymak1_">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
-  <a href="https://www.youtube.com/c/TheAfricanDeveloper">
+  <a href="https://www.youtube.com/@larymak1">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
   <a href="mailto:hillarynyk@gmail.com">
