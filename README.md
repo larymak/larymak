@@ -156,12 +156,6 @@ Explore my publications:
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=larymak&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
-</p>
-
 ## 🐍 Contribution Snake
 
 <p align="center">
