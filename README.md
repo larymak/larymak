@@ -128,6 +128,11 @@ Find my articles on:
 ### 📰 Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [AWS re/Start - Cloud Computing for Beginners](https://dev.to/larymak/aws-restart-cloud-computing-for-beginners-43ea)
+- [AWS re/Start - Cloud Computing for Beginners](https://larymak.hashnode.dev/aws-restart-cloud-computing-for-beginners)
+- [Understanding the OSI Model - Basics for Cybersecurity](https://dev.to/larymak/understanding-the-osi-model-basics-for-cybersecurity-43hp)
+- [Navigating Open-Source: A Beginner&#39;s Manual](https://dev.to/larymak/how-to-contribute-to-open-source-projects-a-handbook-for-beginners-kci)
+- [50+ AI Tools to Boost Productivity - Work Smarter, Not Harder](https://dev.to/larymak/a-list-of-ai-tools-to-boost-productivity-50-tools-21ce)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📊 GitHub Statistics
