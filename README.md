@@ -2,7 +2,7 @@
 
 ## Hillary here, a passionate Technical Writer ✍️ and community advocate, committed to empowering developers and inspiring upcoming tech talent. I thrive in open-source spaces and love collaborating with people who believe in giving back.
 
-- 🔭 Currently working on: Python, Django & Open Source projects
+- 🔭 Currently working on: Python, Django & open-source projects
 - 🌱 Learning: More about AI
 - 👯 Open to collaborating with: Content creators, developers & community builders
 - 💬 Ask me about: Anything tech — I might surprise you! 😂
@@ -24,5 +24,5 @@
 <p align="center">
 <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs?username=larymak&show_icons=true&theme=dracula&title_color=ff8000&text_color=ffffff&bg_color=6a6a6a&locale=en&layout=compact&hide_border=true" alt="larymak" /> 
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=larymak&show_icons=true&theme=dracula&title_color=ff8000&text_color=ffffff&bg_color=6a6a6a&locale=en&hide_border=true" alt="larymak" />
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=larymak&theme=highcontrast&hide_border=true" alt="larymak" />
+<img width="48%" src="https://streak-stats.demolab.com/?user=larymak&theme=highcontrast&hide_border=true" alt="GitHub Streak" />
 </p>
