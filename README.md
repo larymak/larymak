@@ -128,11 +128,16 @@ Find my articles on:
 ### 📰 Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
-- [AWS re/Start - Cloud Computing for Beginners](https://dev.to/larymak/aws-restart-cloud-computing-for-beginners-43ea)
 - [AWS re/Start - Cloud Computing for Beginners](https://larymak.hashnode.dev/aws-restart-cloud-computing-for-beginners)
-- [Understanding the OSI Model - Basics for Cybersecurity](https://dev.to/larymak/understanding-the-osi-model-basics-for-cybersecurity-43hp)
-- [Navigating Open-Source: A Beginner&#39;s Manual](https://dev.to/larymak/how-to-contribute-to-open-source-projects-a-handbook-for-beginners-kci)
-- [50+ AI Tools to Boost Productivity - Work Smarter, Not Harder](https://dev.to/larymak/a-list-of-ai-tools-to-boost-productivity-50-tools-21ce)
+- [How to Contribute to Open-Source Projects – A Handbook for Beginners](https://www.freecodecamp.org/news/how-to-contribute-to-open-source-handbook/)
+- [How to Check if a Key Exists in a Dictionary in Python – Python Dict Has Key](https://www.freecodecamp.org/news/how-to-check-if-a-key-exists-in-a-dictionary-in-python/)
+- [ImportError: cannot import name &#39;force text&#39; from &#39;django.utils.encoding&#39; [Python Error Solved]](https://www.freecodecamp.org/news/importerror-cannot-import-name-force-text-from-django-utils-encoding-python-error-solved/)
+- [What is a PWA? Progressive Web Apps for Beginners](https://www.freecodecamp.org/news/what-are-progressive-web-apps/)
+- [What is Ethical Hacking? A Cybersecurity Definition of Ethical Hackers](https://www.freecodecamp.org/news/what-is-ethical-hacking/)
+- [Open Source Projects Every Developer Should Know About](https://www.freecodecamp.org/news/open-source-projects-every-dev-should-know/)
+- [How to Communicate with ChatGPT – A Guide to Prompt Engineering](https://www.freecodecamp.org/news/how-to-communicate-with-ai-tools-prompt-engineering/)
+- [How to Use GitHub Actions to  Automate Open-Source Projects](https://www.freecodecamp.org/news/automate-open-source-projects-with-github-actions/)
+- [Why Python is Good for Beginners – and How to Start Learning It](https://www.freecodecamp.org/news/why-learn-python-and-how-to-get-started/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📊 GitHub Statistics
