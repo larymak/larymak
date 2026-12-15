@@ -20,6 +20,6 @@ jobs:
       - name: Update latest articles
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          max_post_count: "5"
-          feed_list: "https://larymak.hashnode.dev/rss.xml,https://dev.to/feed/larymak"
+          max_post_count: "10"
+          feed_list: "https://www.freecodecamp.org/news/author/larymak/rss/,https://larymak.hashnode.dev/rss.xml"
           commit_message: "Update latest technical articles"
